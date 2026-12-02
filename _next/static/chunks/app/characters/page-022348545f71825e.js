@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[6471],{36227:(e,s,n)=>{"use strict";n.r(s),n.d(s,{default:()=>a});var r=n(95155);function a(){return(0,r.jsx)("main",{className:"page-frame",children:(0,r.jsx)("p",{children:"角色中心页面重做中，敬请期待。"})})}},62290:(e,s,n)=>{Promise.resolve().then(n.bind(n,36227))}},e=>{e.O(0,[8441,1255,7358],()=>e(e.s=62290)),_N_E=e.O()}]);
